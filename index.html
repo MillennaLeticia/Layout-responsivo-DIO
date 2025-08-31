@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DIO - Layout estilo Discord</title>
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box}
+    body{font-family: Arial, Helvetica, sans-serif;background:#f6f6f6;color:#23272a}
+    a{text-decoration:none;color:inherit}
+
+    /* Navbar */
+    header{position:fixed;top:0;left:0;width:100%;height:64px;background:#5865f2;display:flex;align-items:center;justify-content:space-between;padding:0 24px;z-index:1000}
+    header .logo{color:#fff;font-size:22px;font-weight:700}
+    nav{display:flex;gap:20px}
+    nav a{color:#fff;font-size:15px;font-weight:500;transition:0.2s}
+    nav a:hover{opacity:0.8}
+    .cta{background:#fff;color:#5865f2;padding:8px 16px;border-radius:40px;font-weight:700}
+
+    /* Hero */
+    .hero{display:flex;align-items:center;justify-content:space-between;min-height:100vh;padding:120px 10%;background:#5865f2;color:#fff;flex-wrap:wrap}
+    .hero-text{flex:1;min-width:280px;padding-right:20px}
+    .hero-text h1{font-size:44px;line-height:1.2;margin-bottom:20px}
+    .hero-text p{font-size:18px;max-width:480px;margin-bottom:24px}
+    .hero-text .btn{display:inline-block;background:#fff;color:#23272a;padding:14px 28px;border-radius:28px;font-size:16px;font-weight:600}
+    .hero-img{flex:1;min-width:280px;display:flex;justify-content:center}
+    .hero-img img{max-width:100%;height:auto}
+
+    /* Sections */
+    section{padding:80px 10%;display:flex;align-items:center;gap:40px;flex-wrap:wrap}
+    section:nth-child(even){background:#fff}
+    section:nth-child(odd){background:#f6f6f6}
+    section .text{flex:1;min-width:260px}
+    section .text h2{font-size:32px;margin-bottom:16px}
+    section .text p{font-size:16px;line-height:1.5}
+    section .img{flex:1;min-width:260px;display:flex;justify-content:center}
+    section .img img{max-width:100%;border-radius:12px}
+
+    /* Footer */
+    footer{background:#23272a;color:#fff;padding:40px 10%;margin-top:40px}
+    footer .cols{display:flex;flex-wrap:wrap;gap:40px}
+    footer .col{flex:1;min-width:160px}
+    footer .col h4{margin-bottom:12px}
+    footer .col a{display:block;font-size:14px;margin:6px 0;color:#ccc}
+
+    /* Responsivo */
+    @media(max-width:768px){
+      nav{display:none}
+      .hero{padding:100px 20px;flex-direction:column;text-align:center}
+      .hero-text{padding-right:0}
+      section{flex-direction:column;text-align:center;padding:60px 20px}
+      footer .cols{flex-direction:column;}
+    }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <header>
+    <div class="logo">DIOcord</div>
+    <nav>
+      <a href="#">Início</a>
+      <a href="#">Cursos</a>
+      <a href="#">Comunidade</a>
+      <a href="#">Carreiras</a>
+    </nav>
+    <a href="#" class="cta">Entrar</a>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Entre no mundo da inovação com a DIO</h1>
+      <p>Conecte-se a milhares de devs, aprenda novas habilidades e construa sua carreira com a comunidade mais vibrante de tecnologia.</p>
+      <a href="#" class="btn">Começar agora</a>
+    </div>
+    <div class="hero-img">
+      <img src="https://dummyimage.com/500x400/ffffff/5865f2&text=Comunidade+DIO" alt="Comunidade DIO">
+    </div>
+  </section>
+
+  <!-- Seções -->
+  <section>
+    <div class="text">
+      <h2>Aprenda com Experts</h2>
+      <p>Mentorias, cursos e bootcamps criados por especialistas de mercado para acelerar sua jornada.</p>
+    </div>
+    <div class="img">
+      <img src="https://dummyimage.com/500x300/5865f2/ffffff&text=Mentorias" alt="Mentorias">
+    </div>
+  </section>
+
+  <section>
+    <div class="img">
+      <img src="https://dummyimage.com/500x300/5865f2/ffffff&text=Comunidade" alt="Comunidade">
+    </div>
+    <div class="text">
+      <h2>Conecte-se com a Comunidade</h2>
+      <p>Participe de desafios, colabore em projetos e expanda sua rede de contatos.</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="cols">
+      <div class="col">
+        <h4>Sobre</h4>
+        <a href="#">Quem somos</a>
+        <a href="#">Carreiras</a>
+      </div>
+      <div class="col">
+        <h4>Recursos</h4>
+        <a href="#">Bootcamps</a>
+        <a href="#">Cursos</a>
+      </div>
+      <div class="col">
+        <h4>Comunidade</h4>
+        <a href="#">Eventos</a>
+        <a href="#">Discord</a>
+      </div>
+    </div>
+    <p style="margin-top:20px;font-size:13px;color:#aaa">© 2025 DIO - Todos os direitos reservados</p>
+  </footer>
+</body>
+</html>
